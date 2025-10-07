@@ -1,1 +1,1 @@
-URL: https://filsammy.github.io/fitness-hub-homepage/
+URL: https://filsammy.github.io/static-fitness-homepage/
